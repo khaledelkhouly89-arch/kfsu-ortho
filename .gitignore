@@ -1,0 +1,25 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*service_role*
+*.key
+*.pem
+secrets/
+
+# Patient data and exports: never commit these
+*.xlsx
+*.xls
+*.csv
+*.sql.gz
+*.dump
+backup*/
+exports/
+data/
+
+# Local and system files
+.DS_Store
+Thumbs.db
+node_modules/
+.netlify/
+.vercel/
